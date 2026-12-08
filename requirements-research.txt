@@ -1,0 +1,12 @@
+# DCR - heavy research dependencies.
+# DO NOT install these during Stage 1. They pull large models and have stricter
+# Python/torch constraints; installing them early is the most common cause of a
+# broken environment. Install each one at the stage where it is first used.
+#
+# Stage 8:   pip install ragatouille
+# Stage 9:   pip install dspy-ai
+# Stage 16:  pip install ragas datasets
+ragatouille>=0.0.8
+dspy-ai>=2.5.0
+ragas>=0.2.0
+datasets>=2.20.0

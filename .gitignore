@@ -1,0 +1,23 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+data/chroma/
+data/cache/
+data/experiments/
+*.sqlite3
+*.jsonl
+.streamlit/secrets.toml
+.idea/
+.vscode/
+.DS_Store
+desktop.ini
+
+# Report / Overleaf & scratch artifacts
+Fairderm_Report_Overleaf__2_.pdf
+Report Format Project/
+scratch/
